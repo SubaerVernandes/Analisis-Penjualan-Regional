@@ -272,19 +272,19 @@ Evaluasi pelanggan tidak cukup hanya berdasarkan besarnya Revenue. Perusahaan ju
 
 Berdasarkan Key Insights dan Business Implications, berikut rekomendasi yang dapat dipertimbangkan perusahaan.
 
-### 01. Optimize Product Performance
+### 01. Mengoptimalkan Kinerja Produk
 
 Mempertahankan dan mengoptimalkan produk dengan kontribusi Revenue tinggi seperti Product 26 dan Product 25. Selain itu, mengevaluasi produk dengan Profit Margin tinggi untuk mengidentifikasi peluang peningkatan keuntungan.
 
-### 02. Improve Sales Channel Strategy
+### 02. Meningkatkan Strategi Saluran Penjualan.
 
 Mempertahankan Wholesale sebagai channel utama penghasil Revenue serta mengeksplorasi peluang pengembangan Export karena memiliki Profit Margin tertinggi.
 
-### 03. Strengthen Regional Market Strategy
+### 03. Memperkuat Strategi Pasar Regional.
 
 Mempertahankan performa pasar di wilayah West dan menjadikan California sebagai salah satu benchmark. Perusahaan juga dapat mengevaluasi wilayah dengan kontribusi lebih rendah untuk menemukan peluang pertumbuhan.
 
-### 04. Develop Customer Value Strategy
+### 04. Mengembangkan Strategi Nilai Pelanggan.
 
 Melakukan evaluasi pelanggan berdasarkan Revenue dan Profit Margin, kemudian memprioritaskan:
 
@@ -293,11 +293,11 @@ Melakukan evaluasi pelanggan berdasarkan Revenue dan Profit Margin, kemudian mem
 - Upselling
 - Cross-selling
 
-### 05. Improve Sales Planning
+### 05. Meningkatkan Perencanaan Penjualan.
 
 Menggunakan tren pendapatan bulanan sebagai dasar perencanaan penjualan, persediaan, dan campaign. Perusahaan dapat memperkuat strategi pada periode dengan performa lebih rendah serta mempersiapkan kebutuhan sebelum periode puncak.
 
-### 06. Monitor Profitability
+### 06. Memantau Profitabilitas
 
 Melakukan pemantauan Revenue, Profit, dan Profit Margin secara berkala untuk mengevaluasi kinerja produk, channel, wilayah, dan pelanggan. Hal ini membantu perusahaan menjaga keseimbangan antara pertumbuhan pendapatan dan keuntungan.
 
