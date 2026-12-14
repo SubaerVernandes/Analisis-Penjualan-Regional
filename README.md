@@ -357,7 +357,7 @@ Informasi yang ditampilkan:
 ### 03. Geographic & Customer Performance
 
 <p align="center">
-  <img src="Dasbor Gambar/Picture1.png" width="95%">
+  <img src="Dasbor Gambar/Picture3.png" width="95%">
 </p>
 
 > Sesuaikan nama file gambar dengan nama screenshot yang digunakan di repository GitHub Anda.
